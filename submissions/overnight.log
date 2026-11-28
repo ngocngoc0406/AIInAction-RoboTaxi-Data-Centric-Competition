@@ -1,0 +1,2 @@
+01:57 epoch17: mask mAP@[.5:.95] trên val = 0.4251  (điểm theo cách chấm của cuộc thi = 100 x mAP = 42.51) 
+07:14 final: mask mAP@[.5:.95] trên val = 0.4746  (điểm theo cách chấm của cuộc thi = 100 x mAP = 47.46) mask mAP@[.5:.95] trên val = 0.2630  (điểm theo cách chấm của cuộc thi = 100 x mAP = 26.30) 

@@ -1,0 +1,24 @@
+# Whitelist: only code, docs, reports, submissions
+/*
+!/.gitignore
+!/README.md
+!/DATASETS.md
+!/QUY_TRINH.md
+!/SCRIPT_THUYET_TRINH.md
+!/SLIDE_DOI48.html
+!/TRAINING_REPORT.md
+!/labeling_guideline.md
+!/train_and_export.ipynb
+!/train_and_export_team.ipynb
+!/pseudo_label_vn.log
+!/dataset_convert.log
+!/best.pt
+!/submission_best.zip
+!/submission_best_main.zip
+!/submission_new.zip
+!/tools/
+!/runs/
+!/submissions/
+tools/__pycache__/
+runs/*/weights/
+submissions/*.onnx

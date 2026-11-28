@@ -1,0 +1,66 @@
+Notebook 3.0.0+7880385f | 11 lớp | ultralytics==8.4.214 | imgsz=640
+Xuất ONNX với tham số cố định của cuộc thi: {'format': 'onnx', 'imgsz': 640, 'opset': 17, 'simplify': True, 'dynamic': False, 'batch': 1}
+Ultralytics 8.4.214  Python-3.12.10 torch-2.7.1+cu118 CPU (11th Gen Intel Core i5-11400H @ 2.70GHz)
+YOLO26n-seg summary (fused): 137 layers, 2,706,213 parameters, 0 gradients, 9.2 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'submissions\ft_e1.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) ((1, 47, 8400), (1, 32, 160, 160)) (12.3 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 17...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[34m[1mONNX:[0m export success  3.8s, saved as 'submissions\ft_e1.onnx' (10.6 MB)
+
+Export complete (4.5s)
+Results saved to [1mD:\HKT\submissions\ft_e1.onnx[0m
+Predict:         yolo predict task=segment model=submissions\ft_e1.onnx imgsz=640 
+Validate:        yolo val task=segment model=submissions\ft_e1.onnx imgsz=640 data=D:\HKT\dataset_fast\data_train.yaml 
+Visualize:       https://netron.app
+Kiểm tra ĐẠT: kiến trúc yolo26n-seg, nc=11, input [1, 3, 640, 640], output0 [1, 47, 8400], output1 [1, 32, 160, 160], fp32, tên lớp và dấu vân tay hợp lệ.
+
+======================================================================
+ BÀI NỘP HỢP LỆ: hệ thống chấm sẽ chấp nhận tệp này (về cấu trúc).
+   Tệp nộp : work_ft_e1\submission\submission.zip
+   Kích thước: zip 9.2 MiB (tối đa 42), model.onnx 10.6 MiB (tối đa 45)
+   Nội dung zip: ['model.onnx'] (đúng 1 tệp)
+======================================================================
+
+##### VN val (nhan nhap): 339 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.4667  (điểm theo cách chấm của cuộc thi = 100 x mAP = 46.67)
+AP50 = 0.6693 | AP75 = 0.5020 | 339 ảnh val | 24579 dự đoán | 32 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.620   0.866         371
+ 1  Bus            Xe buýt / xe khách          0.656   0.790          38
+ 2  Truck          Xe tải                      0.669   0.793         107
+ 3  Other vehicle  Phương tiện khác            0.000   0.000           1  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.295   0.514         190  <-- yếu
+ 5  Motorcyclist   Xe máy (có người)           0.611   0.861         818
+ 6  Bicycle        Xe đạp (không người)        0.351   0.689           7
+ 7  Cyclist        Xe đạp (có người)           0.387   0.622          32
+ 8  Pedestrian     Người đi bộ                 0.346   0.576         177  <-- yếu
+ 9  Sign           Biển báo                    0.706   0.918         615
+10  Traffic light  Đèn giao thông              0.492   0.732          53
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+##### Mapillary val: 500 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.2448  (điểm theo cách chấm của cuộc thi = 100 x mAP = 24.48)
+AP50 = 0.4545 | AP75 = 0.2292 | 500 ảnh val | 47815 dự đoán | 591 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.541   0.827        2240
+ 1  Bus            Xe buýt / xe khách          0.267   0.412          69
+ 2  Truck          Xe tải                      0.280   0.397         132
+ 3  Other vehicle  Phương tiện khác            0.054   0.096          50  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.085   0.201          43  <-- yếu
+ 5  Motorcyclist   Xe máy (có người)           0.254   0.462          51
+ 6  Bicycle        Xe đạp (không người)        0.083   0.241          54  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.267   0.592          47
+ 8  Pedestrian     Người đi bộ                 0.216   0.547         642
+ 9  Sign           Biển báo                    0.341   0.600        1150
+10  Traffic light  Đèn giao thông              0.306   0.624         568
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+run_report: work_ft_e1\submission\run_report.json
+submission: work_ft_e1\submission\submission.zip

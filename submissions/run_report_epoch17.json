@@ -1,0 +1,55 @@
+{
+ "team_id": 53,
+ "train_seed": 0,
+ "note": "Huan luyen bang tools/train.py (cung tham so voi o Buoc 3 cua notebook, them oversample anh VN x3); xuat ONNX, tu kiem tra va dong goi bang chinh ma cua train_and_export.ipynb (tools/export_submission.py).",
+ "datasets": {
+  "Mapillary Vistas v2.0": "tools/convert_mapillary.py -> 11 lop, xem DATASETS.md",
+  "star092304/Traffic-sign-detection-VietNam (HF, CC-BY-4.0)": "nhan nhap YOLO11x-seg + SAM2, tools/pseudo_label_vn.py",
+  "pruning": "tools/build_fast.py"
+ },
+ "dataset_dir": "D:\\HKT\\dataset_fast",
+ "image_counts": {
+  "train": 15206,
+  "val": 839
+ },
+ "train_args": null,
+ "best_weights": "submissions\\epoch17.pt",
+ "best_sha256": "2de443319425a4ff963b8a577c6601d704bf5a008850effeb17c255282523a6b",
+ "model_onnx_sha256": "df06757cad011c74538f357ba65f80574a7a311687897fc3f6d630691442a85b",
+ "export_args": {
+  "format": "onnx",
+  "imgsz": 640,
+  "opset": 17,
+  "simplify": true,
+  "dynamic": false,
+  "batch": 1
+ },
+ "versions": {
+  "ultralytics": "8.4.214",
+  "torch": "2.7.1+cu118",
+  "onnx": "1.23.2",
+  "onnxslim": "0.1.99",
+  "onnxruntime": "1.32.0",
+  "numpy": "2.5.5"
+ },
+ "eval_embedded_grader": {
+  "VN val (nhan nhap)": {
+   "map50_95": 0.42514102981972796,
+   "score": 42.5141029819728,
+   "map50": 0.6344214422910954,
+   "per_class_ap": {
+    "Car": 0.6148942930045821,
+    "Bus": 0.5846325310922658,
+    "Truck": 0.6573343761112127,
+    "Other vehicle": 0.0,
+    "Motorcycle": 0.25119476593803036,
+    "Motorcyclist": 0.6072948033635465,
+    "Bicycle": 0.23924361040755238,
+    "Cyclist": 0.2793966928095624,
+    "Pedestrian": 0.2950189653350554,
+    "Sign": 0.6879597365526344,
+    "Traffic light": 0.4595815534025662
+   }
+  }
+ }
+}

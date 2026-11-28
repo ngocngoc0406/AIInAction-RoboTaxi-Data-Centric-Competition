@@ -1,0 +1,129 @@
+Notebook 3.0.0+7880385f | 11 lớp | ultralytics==8.4.214 | imgsz=640
+
+##### submission_final.zip | VN: 339 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.4746  (điểm theo cách chấm của cuộc thi = 100 x mAP = 47.46)
+AP50 = 0.6837 | AP75 = 0.5108 | 339 ảnh val | 24049 dự đoán | 32 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.635   0.871         371
+ 1  Bus            Xe buýt / xe khách          0.690   0.817          38
+ 2  Truck          Xe tải                      0.693   0.818         107
+ 3  Other vehicle  Phương tiện khác            0.000   0.000           1  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.306   0.527         190  <-- yếu
+ 5  Motorcyclist   Xe máy (có người)           0.626   0.882         818
+ 6  Bicycle        Xe đạp (không người)        0.340   0.754           7  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.357   0.569          32
+ 8  Pedestrian     Người đi bộ                 0.345   0.579         177
+ 9  Sign           Biển báo                    0.712   0.932         615
+10  Traffic light  Đèn giao thông              0.515   0.772          53
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+##### submission_final.zip | Mapillary: 500 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.2543  (điểm theo cách chấm của cuộc thi = 100 x mAP = 25.43)
+AP50 = 0.4748 | AP75 = 0.2364 | 500 ảnh val | 47382 dự đoán | 591 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.549   0.831        2240
+ 1  Bus            Xe buýt / xe khách          0.296   0.450          69
+ 2  Truck          Xe tải                      0.300   0.423         132
+ 3  Other vehicle  Phương tiện khác            0.061   0.127          50  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.096   0.275          43  <-- yếu
+ 5  Motorcyclist   Xe máy (có người)           0.277   0.498          51
+ 6  Bicycle        Xe đạp (không người)        0.081   0.230          54  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.261   0.587          47
+ 8  Pedestrian     Người đi bộ                 0.220   0.550         642
+ 9  Sign           Biển báo                    0.345   0.607        1150
+10  Traffic light  Đèn giao thông              0.312   0.643         568
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+##### submission_final.zip | All: 839 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.3494  (điểm theo cách chấm của cuộc thi = 100 x mAP = 34.94)
+AP50 = 0.5713 | AP75 = 0.3546 | 839 ảnh val | 71431 dự đoán | 623 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.560   0.835        2611
+ 1  Bus            Xe buýt / xe khách          0.438   0.586         107
+ 2  Truck          Xe tải                      0.477   0.603         239
+ 3  Other vehicle  Phương tiện khác            0.054   0.117          51  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.265   0.480         233
+ 5  Motorcyclist   Xe máy (có người)           0.606   0.860         869
+ 6  Bicycle        Xe đạp (không người)        0.105   0.283          61  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.284   0.578          79
+ 8  Pedestrian     Người đi bộ                 0.243   0.557         819  <-- yếu
+ 9  Sign           Biển báo                    0.483   0.735        1765
+10  Traffic light  Đèn giao thông              0.328   0.651         621
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+##### submission_epoch17.zip | VN: 339 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.4251  (điểm theo cách chấm của cuộc thi = 100 x mAP = 42.51)
+AP50 = 0.6344 | AP75 = 0.4670 | 339 ảnh val | 26672 dự đoán | 32 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.615   0.847         371
+ 1  Bus            Xe buýt / xe khách          0.585   0.773          38
+ 2  Truck          Xe tải                      0.657   0.797         107
+ 3  Other vehicle  Phương tiện khác            0.000   0.000           1  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.251   0.467         190  <-- yếu
+ 5  Motorcyclist   Xe máy (có người)           0.607   0.865         818
+ 6  Bicycle        Xe đạp (không người)        0.239   0.605           7  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.279   0.472          32
+ 8  Pedestrian     Người đi bộ                 0.295   0.502         177
+ 9  Sign           Biển báo                    0.688   0.914         615
+10  Traffic light  Đèn giao thông              0.460   0.736          53
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+##### submission_epoch17.zip | Mapillary: 500 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.2249  (điểm theo cách chấm của cuộc thi = 100 x mAP = 22.49)
+AP50 = 0.4191 | AP75 = 0.2153 | 500 ảnh val | 47662 dự đoán | 591 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.527   0.807        2240
+ 1  Bus            Xe buýt / xe khách          0.232   0.358          69
+ 2  Truck          Xe tải                      0.263   0.371         132
+ 3  Other vehicle  Phương tiện khác            0.017   0.034          50  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.087   0.214          43  <-- yếu
+ 5  Motorcyclist   Xe máy (có người)           0.252   0.481          51
+ 6  Bicycle        Xe đạp (không người)        0.062   0.155          54  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.237   0.518          47
+ 8  Pedestrian     Người đi bộ                 0.200   0.517         642
+ 9  Sign           Biển báo                    0.314   0.559        1150
+10  Traffic light  Đèn giao thông              0.283   0.596         568
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+##### submission_epoch17.zip | All: 839 anh
+==============================================================================
+mask mAP@[.5:.95] trên val = 0.3132  (điểm theo cách chấm của cuộc thi = 100 x mAP = 31.32)
+AP50 = 0.5169 | AP75 = 0.3212 | 839 ảnh val | 74334 dự đoán | 623 nhãn nhỏ bị bỏ qua
+
+id  lớp            tên tiếng Việt         AP[.5:.95]    AP50 số nhãn val
+ 0  Car            Ô tô con                    0.538   0.812        2611
+ 1  Bus            Xe buýt / xe khách          0.365   0.520         107
+ 2  Truck          Xe tải                      0.442   0.566         239
+ 3  Other vehicle  Phương tiện khác            0.014   0.028          51  <-- yếu
+ 4  Motorcycle     Xe máy (không người)        0.219   0.419         233
+ 5  Motorcyclist   Xe máy (có người)           0.587   0.843         869
+ 6  Bicycle        Xe đạp (không người)        0.071   0.176          61  <-- yếu
+ 7  Cyclist        Xe đạp (có người)           0.245   0.502          79
+ 8  Pedestrian     Người đi bộ                 0.213   0.516         819  <-- yếu
+ 9  Sign           Biển báo                    0.455   0.699        1765
+10  Traffic light  Đèn giao thông              0.296   0.605         621
+Lưu ý: đây là điểm trên tập val của đội (và best.pt được chọn theo chính tập này nên hơi lạc quan); điểm thật là điểm trên bộ test ẩn.
+==============================================================================
+
+===== TONG KET =====
+submission_final.zip         VN          339 anh  mAP50-95  47.46  mAP50  68.37
+submission_final.zip         Mapillary   500 anh  mAP50-95  25.43  mAP50  47.48
+submission_final.zip         All         839 anh  mAP50-95  34.94  mAP50  57.13
+submission_epoch17.zip       VN          339 anh  mAP50-95  42.51  mAP50  63.44
+submission_epoch17.zip       Mapillary   500 anh  mAP50-95  22.49  mAP50  41.91
+submission_epoch17.zip       All         839 anh  mAP50-95  31.32  mAP50  51.69

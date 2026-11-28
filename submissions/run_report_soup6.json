@@ -1,0 +1,73 @@
+{
+ "team_id": 53,
+ "train_seed": 0,
+ "note": "Huan luyen bang tools/train.py (cung tham so voi o Buoc 3 cua notebook, them oversample anh VN x3); xuat ONNX, tu kiem tra va dong goi bang chinh ma cua train_and_export.ipynb (tools/export_submission.py).",
+ "datasets": {
+  "Mapillary Vistas v2.0": "tools/convert_mapillary.py -> 11 lop, xem DATASETS.md",
+  "star092304/Traffic-sign-detection-VietNam (HF, CC-BY-4.0)": "nhan nhap YOLO11x-seg + SAM2, tools/pseudo_label_vn.py",
+  "pruning": "tools/build_fast.py"
+ },
+ "dataset_dir": "D:\\HKT\\dataset_fast",
+ "image_counts": {
+  "train": 15206,
+  "val": 839
+ },
+ "train_args": null,
+ "best_weights": "submissions\\soup6.pt",
+ "best_sha256": "864036408c74e113aee7fa0ae60db7a9ad7bf75101fadddf0ab24a95d2aa44b0",
+ "model_onnx_sha256": "cdb9cb4144e91b4a2f816decd5962bd33be5c1790f3c27006090a0fb8f9c00e8",
+ "export_args": {
+  "format": "onnx",
+  "imgsz": 640,
+  "opset": 17,
+  "simplify": true,
+  "dynamic": false,
+  "batch": 1
+ },
+ "versions": {
+  "ultralytics": "8.4.214",
+  "torch": "2.7.1+cu118",
+  "onnx": "1.23.2",
+  "onnxslim": "0.1.99",
+  "onnxruntime": "1.32.0",
+  "numpy": "2.5.5"
+ },
+ "eval_embedded_grader": {
+  "VN val (nhan nhap)": {
+   "map50_95": 0.47492007426565047,
+   "score": 47.492007426565046,
+   "map50": 0.6833803073379777,
+   "per_class_ap": {
+    "Car": 0.6306496536586054,
+    "Bus": 0.6968015082153951,
+    "Truck": 0.6965542350952272,
+    "Other vehicle": 0.0,
+    "Motorcycle": 0.3035375780025734,
+    "Motorcyclist": 0.6253313088576187,
+    "Bicycle": 0.3431760823141138,
+    "Cyclist": 0.35128346478446354,
+    "Pedestrian": 0.35153702703440015,
+    "Sign": 0.7128440707387027,
+    "Traffic light": 0.5124058882210549
+   }
+  },
+  "Mapillary val": {
+   "map50_95": 0.25571127658336373,
+   "score": 25.571127658336373,
+   "map50": 0.4771138981532539,
+   "per_class_ap": {
+    "Car": 0.5486616361152058,
+    "Bus": 0.2973655693145918,
+    "Truck": 0.30276455475870895,
+    "Other vehicle": 0.05959856419403788,
+    "Motorcycle": 0.09099140618855564,
+    "Motorcyclist": 0.2702606656716321,
+    "Bicycle": 0.08745164331946066,
+    "Cyclist": 0.273882515094083,
+    "Pedestrian": 0.22006282586215536,
+    "Sign": 0.34703115157939946,
+    "Traffic light": 0.31475351031917065
+   }
+  }
+ }
+}
