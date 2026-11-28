@@ -1,5 +1,5 @@
 {
- "team_id": 53,
+ "team_id": 48,
  "train_seed": 0,
  "note": "Huan luyen bang tools/train.py (cung tham so voi o Buoc 3 cua notebook, them oversample anh VN x3); xuat ONNX, tu kiem tra va dong goi bang chinh ma cua train_and_export.ipynb (tools/export_submission.py).",
  "datasets": {

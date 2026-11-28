@@ -1,4 +1,4 @@
-# Báo cáo huấn luyện (đội 53)
+# Báo cáo huấn luyện (đội 48)
 
 Mô hình cố định: `yolo26n-seg.pt`, imgsz 640. Máy: RTX 3050 Laptop 4 GB, RAM 16 GB, Windows.
 Ultralytics 8.4.214, torch 2.7.1+cu118. Seed 0, `deterministic=True`.

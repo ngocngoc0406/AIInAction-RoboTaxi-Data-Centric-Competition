@@ -1,4 +1,4 @@
-# AIInAction RoboTaxi Data-Centric Competition – Đội 53
+# AIInAction RoboTaxi Data-Centric Competition – Đội 48
 
 Phân đoạn instance 11 lớp giao thông (Car, Bus, Truck, Other vehicle, Motorcycle, Motorcyclist, Bicycle, Cyclist,
 Pedestrian, Sign, Traffic light) với mô hình cố định **YOLO26n-seg, imgsz 640**. Đội tập trung cải thiện dữ liệu.

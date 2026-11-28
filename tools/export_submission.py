@@ -29,7 +29,7 @@ def main():
     ap.add_argument('--val', default=str(ROOT / 'dataset_fast'))
     ap.add_argument('--n-mapillary', type=int, default=300)
     ap.add_argument('--no-eval', action='store_true')
-    ap.add_argument('--team-id', type=int, default=53)
+    ap.add_argument('--team-id', type=int, default=48)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding='utf-8')
     sys.stderr.reconfigure(encoding='utf-8')
